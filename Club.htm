@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Ritz-Carlton Club Experience</title>
+    <!-- <link rel="stylesheet" href="styles.css">-->
+     <style>
+        /* Basic Reset and Global Styles */
+body {
+    font-family: 'Arial', sans-serif; /* Replace with actual font like 'serif' or specific one */
+    margin: 0;
+    padding: 0;
+    color: #333; /* Dark text color */
+    background-color: #fff;
+    line-height: 1.6;
+}
+
+/* -------------------- Header Styling -------------------- */
+header {
+    width: 100%;
+    /* No fixed height to allow image to dictate size */
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    background-color: #fff; /* White background for the bar */
+    border-bottom: 1px solid #eee;
+    font-size: 0.8em;
+}
+
+.logo-link {
+    font-weight: bold;
+    color: #000;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    padding: 5px 10px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* -------------------- Main Content Styling -------------------- */
+main {
+    padding: 40px 10%; /* General side padding */
+    max-width: 1200px; /* Max width for content centering */
+    margin: 0 auto;
+}
+
+/* Main Titles and Intro */
+.club-experience {
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+.subtitle {
+    font-size: 0.8em;
+    text-transform: uppercase;
+    color: #999;
+    margin-bottom: 5px;
+    font-weight: normal;
+    letter-spacing: 3px;
+}
+
+.main-title {
+    font-size: 2.5em;
+    font-weight: 300;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.intro-paragraph {
+    font-size: 1.1em;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.8;
+}
+
+/* Upgrade CTA Section */
+.upgrade-cta {
+    text-align: center;
+    padding: 40px 0;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    margin: 30px 0;
+}
+
+.upgrade-cta h2 {
+    font-size: 1.5em;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 30px;
+    margin-top: 20px;
+    background-color: #B8860B; /* Example Gold color */
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.9em;
+    border: 1px solid #B8860B;
+}
+
+/* Features Section */
+.features {
+    padding-top: 40px;
+}
+
+.feature-block {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.feature-block img {
+    width: 100%; /* Make images responsive */
+    max-width: 600px; /* Example max width */
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.feature-block h3 {
+    font-size: 1.4em;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.feature-block p {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+
+/* -------------------- Footer Styling -------------------- */
+footer {
+    background-color: #f7f7f7; /* Light gray background */
+    color: #666;
+    padding: 20px 10%;
+    text-align: center;
+    font-size: 0.8em;
+}
+
+.footer-contact p {
+    margin: 5px 0;
+}
+
+/* Media Query for larger screens if needed to change layout (like side-by-side feature blocks) */
+/*
+@media (min-width: 768px) {
+    .features {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+}
+*/
+     </style>
+    </head>
+<body>
+
+    <header>
+        <div class="top-bar">
+            <a href="" class="logo-link">
+                THE RITZ-CARLTON
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#">Menu</a></li>
+                    <li><a href="#">Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="hero-image">
+            <img src="https://cache.marriott.com/content/dam/marriott-renditions/PNQRZ/pnqrz-golf-1993-hor-pano.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1600px:*" alt="The Ritz-Carlton building exterior and gardens">
+        </div>
+    </header>
+
+    <main>
+        <section class="club-experience">
+            <h5 class="subtitle">Elevate Your Stay</h5>
+            <h1 class="main-title">THE RITZ-CARLTON CLUB EXPERIENCE</h1>
+            <p class="intro-paragraph">
+                The Ritz-Carlton Club elevates luxury and seamless service to new levels. From extraordinary service and amenities to delicious culinary presentations and impeccable accommodations, the Club provides a sanctuary for relaxation and an exclusive gateway to the best of the destination.
+            </p>
+        </section>
+
+        <section class="upgrade-cta">
+            <h2>UPGRADE YOUR STAY TO CLUB</h2>
+            <p>Treat yourself to remarkable, lavish accommodations and a premium level of service. For a memorable retreat, Club level rooms and suites come complete with exclusive access to The Club Lounge. Ensure your stay is complete with Club access.</p>
+            <a href="#" class="button">Reserve Now</a>
+        </section>
+
+        <section class="features">
+            <div class="feature-block">
+                <img src="https://cache.marriott.com/content/dam/marriott-renditions/PNQRZ/pnqrz-ritz-club-7636-hor-clsc.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1300px:*" alt="Club Lounge interior with seating">
+                <h3>Club Lounge Access</h3>
+                <p>Begin your stay with exclusive access to The Club Lounge, where you'll be treated to a dedicated space with tailored service. By reserving a Club level room, you gain access to The Club Lounge and enjoy a dedicated concierge, impeccable culinary presentations, and more.</p>
+            </div>
+
+            <div class="feature-block">
+                <img src="https://cache.marriott.com/is/image/marriotts7prod/pnqrz-concierge-50697651:Classic-Hor?wid=1300&fit=constrain" alt="Ritz-Carlton staff member in uniform">
+                <h3>Dedicated Concierge</h3>
+                <p>From dinner reservations to personalized recommendations, our dedicated Club Concierge team elevates your experience. They'll attend to your every need, ensuring you receive exceptional, intuitive service throughout your stay.</p>
+            </div>
+
+            <div class="feature-block">
+                <img src="https://cache.marriott.com/is/image/marriotts7prod/pnqrz-carlton-club-50697638:Classic-Hor?wid=1300&fit=constrain" alt="A selection of gourmet food on a countertop">
+                <h3>Daily Culinary Presentations</h3>
+                <p>Complimentary culinary presentations include the exquisite and all-day-prepared food and beverage selection, from delighting morning breakfast to tempting afternoon tea, hors d'oeuvres, and irresistible desserts and cordials.</p>
+            </div>
+
+            <div class="feature-block">
+                <img src="https://cache.marriott.com/content/dam/marriott-renditions/PNQRZ/pnqrz-premier-5068-hor-clsc.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=1300px:*" alt="Guest room with a view">
+                <h3>In-Room Amenities</h3>
+                <p>More than ever, our luxurious amenities provide you with the comfort and elegance you expect. Personalized touches, exclusive toiletries, and spacious, well-appointed rooms create an atmosphere of serenity. From plush linens to breathtaking views, your stay is elevated.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-contact">
+            <p>GOLF COURSE SQUARE, AIRPORT ROAD YERWADA</p>
+            <p>PUNE, MAHARASHTRA, INDIA 411006</p>
+            </div>
+    </footer>
+
+</body>
+</html>

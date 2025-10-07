@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Ritz-Carlton, Pune - Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* --- General Styles --- */
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #fff;
+    color: #333;
+    /* Padding to prevent content from being hidden by the fixed reserve bar */
+    padding-bottom: 80px; 
+}
+
+/* --- Header --- */
+.main-header {
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    /* Mobile view shows logo centered above nav */
+    text-align: center;
+}
+
+.logo {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #000;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #555;
+    font-size: 13px;
+    padding-bottom: 5px;
+}
+
+.main-nav a.active {
+    font-weight: bold;
+    color: #000;
+    border-bottom: 2px solid #000;
+}
+
+
+/* --- Main Content & Gallery --- */
+main {
+    padding: 20px;
+}
+
+.gallery-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-container h1 {
+    text-align: center;
+    font-family: serif;
+    font-weight: 400;
+    letter-spacing: 3px;
+    font-size: 24px;
+    margin: 30px 0;
+}
+
+.gallery-section {
+    margin-bottom: 50px;
+}
+
+.gallery-section h2 {
+    text-align: center;
+    font-family: serif;
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.image-grid {
+    display: grid;
+    /* Creates a responsive grid that fits as many 300px columns as possible */
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 10px;
+}
+
+.grid-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --- Bonvoy Promo Section --- */
+.bonvoy-promo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 40px 20px;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    margin: 40px 0;
+}
+
+.bonvoy-promo a {
+    color: #555;
+    text-decoration: none;
+    font-size: 14px;
+}
+.bonvoy-promo a:hover {
+    text-decoration: underline;
+}
+
+/* --- Footer (from previous request) --- */
+.site-footer {
+    background-color: #EAEBF0;
+    color: #555;
+    padding: 40px 0;
+}
+
+.footer-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-line {
+    border: none;
+    height: 1px;
+    background-color: #C8CBD2;
+    margin: 25px 0;
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 48%;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.privacy-link span {
+    color: #007bff;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.footer-info {
+    margin-top: 30px;
+}
+
+.address, .fax {
+    font-size: 14px;
+    letter-spacing: 1px;
+    line-height: 1.6;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.fax {
+    margin-top: 15px;
+}
+
+.social-media {
+    margin-top: 30px;
+}
+
+.social-media a {
+    color: #555;
+    font-size: 20px;
+    border: 1px solid #C8CBD2;
+    padding: 8px;
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    text-align: center;
+    line-height: 24px;
+}
+
+.prod-id {
+    margin-top: 30px;
+    font-size: 11px;
+    color: #888;
+}
+
+/* --- Reserve Bar (from previous request) --- */
+.reserve-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #111;
+    padding: 15px 0;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+.reserve-bar button {
+    display: block;
+    width: 100%;
+    border: none;
+    background-color: transparent;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+/* --- Media query for larger screens --- */
+@media (min-width: 768px) {
+    .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        margin-bottom: 0;
+    }
+
+    .bonvoy-promo {
+        flex-direction: row;
+        justify-content: center;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-content">
+            <a href="#" class="logo">THE RITZ-CARLTON</a>
+            <nav class="main-nav">
+                <a href="#">Rooms & Suites</a>
+                <a href="#">Offers</a>
+                <a href="#">Dining</a>
+                <a href="#">Spa</a>
+                <a href="#" class="active">Photos & Videos</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="gallery-container">
+            <h1>PHOTOS AND VIDEOS</h1>
+            
+            <section class="gallery-section">
+                <h2>SUITES & ROOMS</h2>
+                <div class="image-grid">
+                    <div class="grid-item"><img src="https://cache.marriott.com/content/dam/marriott-renditions/PNQRZ/pnqrz-executive-5064-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=375px:*" alt="Hotel Suite"></div>
+                    <div class="grid-item"><img src="https://cache.marriott.com/content/dam/marriott-renditions/PNQRZ/pnqrz-deluxe-queen-5059-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=750px:*" alt="Hotel Bedroom"></div>
+                    <div class="grid-item"><img src="https://cache.marriott.com/content/dam/marriott-renditions/PNQRZ/pnqrz-suite-dining-7644-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=375px:*" alt="Walk-in Closet"></div>
+            </section>
+
+            <section class="gallery-section">
+                <h2>DINING</h2>
+                <div class="image-grid">
+                    <div class="grid-item"><img src="https://cache.marriott.com/content/dam/marriott-renditions/PNQRZ/pnqrz-kitchen-8330-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=375px:*" alt="Main Restaurant"></div>
+                    <div class="grid-item"><img src="https://cache.marriott.com/is/image/marriotts7prod/pnqrz-aasmana-7630:Wide-Hor?wid=375&fit=constrain" alt="Lounge Area"></div>
+                    <div class="grid-item"><img src="https://cache.marriott.com/content/dam/marriott-renditions/PNQRZ/pnqrz-private-dining-8324-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=750px:*" alt="Hotel Bar"></div>
+                    
+                </div>
+            </section>
+
+             <section class="gallery-section">
+                <h2>HOTEL IMAGES</h2>
+                <div class="image-grid">
+                    <!-- <div class="grid-item"><img src="https://cache.marriott.com/is/image/marriotts7prod/pnqrz-aasmana-7631:Wide-Ver?wid=750&fit=constrain" alt="Hotel Exterior"></div> -->
+                    <div class="grid-item"><img src="https://cache.marriott.com/is/image/marriotts7prod/pnqrz-spa-50685597:Wide-Hor?wid=375&fit=constrain" alt="Hotel Lobby"></div>
+                    <div class="grid-item"><img src="https://cache.marriott.com/content/dam/marriott-renditions/PNQRZ/pnqrz-golf-1993-hor-wide.jpg?output-quality=70&interpolation=progressive-bilinear&downsize=375px:*" alt="Hotel Entrance"></div>
+                </div>
+            </section>
+        </div>
+
+        <section class="bonvoy-promo">
+            <img src="https://via.placeholder.com/100x40/eeeeee/000000?text=BONVOY" alt="Marriott Bonvoy Logo" class="bonvoy-logo">
+            <a href="#">Discover the benefits of The Ritz-Carlton Rewards App &gt;</a>
+        </section>
+    </main><footer class="site-footer">
+        <div class="footer-content">
+            <hr class="footer-line">
+            <nav class="footer-nav">
+                <ul class="footer-links">
+                    <li><a href="#">Overview</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">Suites & Rooms</a></li>
+                    <li><a href="#">Club</a></li>
+                    <li><a href="#">Dining</a></li>
+                    <li><a href="#">Spa</a></li>
+                </ul>
+                <ul class="footer-links">
+                    <li><a href="#">Destination & Activities</a></li>
+                    <li><a href="#">Meetings & Weddings</a></li>
+                    <li><a href="#" class="privacy-link"><span>☑️</span> Your Privacy Choices</a></li>
+                    <li><a href="#">Privacy Center</a></li>
+                </ul>
+            </nav>
+            <hr class="footer-line">
+            
+            <div class="footer-info">
+                <p class="address">
+                    GOLF COURSE SQUARE, AIRPORT ROAD, YERWADA,<br>
+                    PUNE, MAHARASHTRA, INDIA, 411006
+                </p>
+                <p class="fax">FAX: +91 206-7675100</p>
+            </div>
+
+            <div class="social-media">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+
+            <p class="prod-id">prod31.58222330C-5978-5B41-B457-251772F7DBD1.rel-R24.9.4</p>
+        </div>
+    </footer>
+    
+    <div class="reserve-bar">
+        <button type="button">RESERVE</button>
+    </div>
+
+</body>
+</html>
